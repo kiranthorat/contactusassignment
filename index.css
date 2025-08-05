@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-rows: 80px 1fr 60px;
+    height: 100vh;
+    border: 2px solid #222;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222;
+    padding: 0 20px;
+}
+
+.logo {
+    height: 60px;
+}
+
+.nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #4B2E83;
+    font-weight: bold;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    border-bottom: 1px solid #222;
+}
+
+.left-panel {
+    border-right: 1px solid #222;
+    padding: 30px;
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.signup-form {
+    padding: 30px;
+}
+
+.signup-form h2 {
+    margin-top: 0;
+}
+
+.signup-form label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+.signup-form input {
+    width: 200px;
+    margin-bottom: 10px;
+}
+
+.signup-form button {
+    margin-right: 10px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 10px 20px;
+    font-size: 0.95em;
+}
+
+.footer .nav a {
+    margin-left: 15px;
+}
+
+.dummy-content {
+    max-width: 350px;
+}
